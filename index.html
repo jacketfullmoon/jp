@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Jack's Portfolio</title>
+<meta name="description" content="Apps and games made by Jack." />
+<meta name="theme-color" content="#07030f" />
+<meta property="og:title" content="Jack's Portfolio" />
+<meta property="og:description" content="Apps and games made by Jack." />
+<meta property="og:type" content="website" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231a0633'/><g fill='%23fff2cc'><rect x='13' y='28' width='8' height='22'/><rect x='27' y='15' width='10' height='35'/><rect x='43' y='33' width='8' height='17'/></g></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;400;600;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ===== background city scene (purely decorative) ===== -->
+<div class="scene" aria-hidden="true">
+  <div class="sky"></div>
+  <div class="moon"></div>
+  <div class="glow"></div>
+  <canvas id="city"></canvas>
+  <div class="haze"></div>
+  <div class="vignette"></div>
+</div>
+
+<div class="wrap">
+
+  <header class="hero">
+    <p class="eyebrow">Apps &amp; Games</p>
+    <h1 class="title"><span>Jack's</span><span>Portfolio</span></h1>
+    <p class="sub">A few things I built. Pick one to open it.</p>
+  </header>
+
+  <main>
+    <ul class="grid">
+
+      <!-- ================================================================
+           EDIT YOUR LINKS HERE
+           For each card change:
+             href="..."  -> the real link to your app or game
+             <h2>        -> the name
+             <p>         -> one line about it
+             <span class="tag"> -> e.g. Unity, iOS, Web, WebGL
+           ================================================================ -->
+
+      <li class="card" style="--i:0">
+        <a href="https://jackgas.vercel.app" target="_blank" rel="noopener">
+          <span class="glare"></span>
+          <span class="top">
+            <span class="icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11h4M8 9v4M15.5 11h.01M18 13h.01"/><path d="M17.3 5H6.7a4.7 4.7 0 0 0-4.6 3.8L1 15.2A2.6 2.6 0 0 0 3.6 18c1 0 1.9-.5 2.4-1.4L7 15h10l1 1.6c.5.9 1.4 1.4 2.4 1.4a2.6 2.6 0 0 0 2.6-2.8l-1.1-6.4A4.7 4.7 0 0 0 17.3 5Z"/></svg>
+            </span>
+            <span class="num">01</span>
+          </span>
+          <h2>JackGas</h2>
+          <p>Let's find cheap gas.</p>
+          <span class="meta"><span class="tag">Web App</span><span class="go">Open<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></span>
+        </a>
+      </li>
+
+      <li class="card" style="--i:1">
+        <a href="https://wipark.vercel.app" target="_blank" rel="noopener">
+          <span class="glare"></span>
+          <span class="top">
+            <span class="icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18.5h2"/></svg>
+            </span>
+            <span class="num">02</span>
+          </span>
+          <h2>WiPark</h2>
+          <p>Let's find free parking.</p>
+          <span class="meta"><span class="tag">Web App</span><span class="go">Open<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></span>
+        </a>
+      </li>
+
+      <!-- This one is a panel, not a link. To turn it into a link, swap the
+           two <span class="panel"> tags for <a href="YOUR-LINK" target="_blank" rel="noopener"> and </a>. -->
+      <li class="card wide" style="--i:2">
+        <span class="panel">
+          <span class="glare"></span>
+          <span class="top">
+            <span class="icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8 20 7v10l-8 4.2L4 17V7l8-4.2Z"/><path d="M4 7l8 4.2L20 7M12 11.2V21"/></svg>
+            </span>
+            <span class="num">03</span>
+          </span>
+          <h2>Project Three</h2>
+          <p>This is a mobile AR game, please ask me about it!</p>
+          <span class="meta"><span class="tag">Mobile AR</span></span>
+        </span>
+      </li>
+
+
+    </ul>
+  </main>
+
+  <footer class="foot">
+    <span>Built by Jack</span>
+    <span class="dot">&bull;</span>
+    <span id="year">2026</span>
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
